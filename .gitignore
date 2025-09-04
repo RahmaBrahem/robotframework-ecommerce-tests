@@ -1,0 +1,57 @@
+# === Résultats de tests Robot Framework ===
+output.xml
+log.html
+report.html
+*.log
+*.xml
+*.html
+
+# === Fichiers temporaires ===
+*.tmp
+*.temp
+*.bak
+
+# === Dossiers de résultats personnalisés ===
+**/result/
+/logs/
+/reports/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# === Fichiers de configuration sensibles ===
+*.robotsettings
+*.secrets
+*.env
+
+# === Fichiers sensibles de configuration ===
+**/Variables/
+!variables-example.txt
+
+# === IDEs ===
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# === Fichiers système ===
+.DS_Store
+Thumbs.db

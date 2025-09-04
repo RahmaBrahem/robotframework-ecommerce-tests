@@ -1,0 +1,49 @@
+# ST_Connexion
+
+*** Variables ***
+# Locators
+${champ_username}    id=user-name
+${champ_password}    id=password
+${login_button}    id=login-button
+# Jeu De Données (JDD)
+${browser}    Chrome
+${url}    https://www.exemple.com/
+${invalid_user_locked}    invalid_locked_out_user
+${invalid_user}    invalid_user_name
+${valid_user_standard}    valid_standard_user
+${passwordGeneral}    password
+
+# ST_Add_To_Cart
+
+*** Variables ***
+# Locators
+${champ_username}    id=user-name
+${champ_password}    id=password
+${login_button}    id=login-button
+${add_to_cart_button}    id=add-to-cart-sauce-labs-backpack
+${number_article_added}    class=shopping_cart_badge
+${filtre_product}    class=product_sort_container
+${product_prices}    class=inventory_item_price
+# Jeu De Données (JDD)
+${browser}    Chrome
+${url}    https://www.exemple.com/
+${valid_user_standard}    valid_standard_user
+${passwordGeneral}    password
+
+# ST_Check_Out
+
+*** Variables ***
+# Locators
+${page_title}    class=title
+${checkout_button}    id=checkout
+${champ_firstName}    id=first-name    
+${champ_lastName}    id=last-name
+${champ_postalCode}    id=postal-code
+${continue_button}    id=continue
+${newPage_title}    class=title
+${finish_button}    id=finish
+# Jeu De Données (JDD)
+${firstName_value}    firstName
+${lastName_value}    lastName
+${postalCode_value}    postalCode
+
